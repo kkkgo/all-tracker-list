@@ -116,6 +116,7 @@ http://shubt.net:2710/announce
 http://siwserver.duckdns.org:9900/announce
 http://smurfsoft.com:6969/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://supertracker.cc.cd:80/announce
 http://t-backup.213891.xyz:80/announce
 http://t.acg.rip:6699/announce
@@ -446,6 +447,7 @@ https://trackers.nekosunevr.co.uk:443/announce
 https://trackers.ptlsp.com:443/announce
 https://trackers.run:443/announce
 https://ttracker.just-h.party:443/announce
+https://tycho.sytes.net:443/announce
 https://wolf.parrot.run:443/announce
 https://wsad.run.place:443/announce
 https://www.peckservers.com:9443/announce
@@ -730,6 +732,7 @@ udp://tracker.dump.cl:6969/announce
 udp://tracker.edkj.club:6969/announce
 udp://tracker.evergarden.uk:1914/announce
 udp://tracker.farted.net:6969/announce
+udp://tracker.fastpeer.top:6969/announce
 udp://tracker.filemail.com:6969/announce
 udp://tracker.flatuslifir.is:6969/announce
 udp://tracker.fnix.net:6969/announce
