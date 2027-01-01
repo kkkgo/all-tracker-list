@@ -51,6 +51,7 @@ http://fe.dealclub.de:6969/announce
 http://finbytes.org:80/announce.php
 http://fleira.no:6969/announce
 http://fosstorrents.com:6969/announce
+http://freepbx-saltocasa.ddns.net:19000/announce
 http://ftp.pet:2710/announce
 http://ftp.pet:6969/announce
 http://highteahop.top:6960/announce
@@ -143,6 +144,7 @@ http://tr1.aag.moe:2095/announce
 http://tracker-rh.zhuqiy.eu.org:80/announce
 http://tracker-zhuqiy.dgj055.icu:80/announce
 http://tracker.23794.top:6969/announce
+http://tracker.2550505.my:80/announce
 http://tracker.alaskantf.com:6969/announce
 http://tracker.auctor.tv:6969/announce
 http://tracker.beeimg.com:6969/announce
@@ -359,6 +361,7 @@ https://tracker.cloudit.top:443/announce
 https://tracker.cutie.dating:443/announce
 https://tracker.cybar.xyz:443/announce
 https://tracker.dev-null.rocks:443/announce
+https://tracker.enitin.xyz:443/announce
 https://tracker.expli.top:443/announce
 https://tracker.foreverpirates.co:443/announce
 https://tracker.fr.eu.org:443/announce
@@ -693,6 +696,7 @@ udp://tracker.0x7c0.com:6969/announce
 udp://tracker.1048576.cn:17272/announce
 udp://tracker.1h.is:1337/announce
 udp://tracker.23794.top:6969/announce
+udp://tracker.2550505.my:6969/announce
 udp://tracker.4.babico.name.tr:3131/announce
 udp://tracker.6.babico.name.tr:6969/announce
 udp://tracker.alaskantf.com:6969/announce
@@ -798,6 +802,7 @@ udp://tracker.skynetcloud.site:6969/announce
 udp://tracker.skyts.net:6969/announce
 udp://tracker.srv00.com:6969/announce
 udp://tracker.startwork.cv:1337/announce
+udp://tracker.swarm.vrma.dev:6969/announce
 udp://tracker.swateam.org.uk:2710/announce
 udp://tracker.t-1.org:6969/announce
 udp://tracker.t-rb.org:6969/announce
@@ -857,6 +862,7 @@ udp://udp.tracker.projectk.org:23333/announce
 udp://udp1.torrust-tracker-demo.com:6969/announce
 udp://uploads.gamecoast.net:6969/announce
 udp://utracker.ghostchu-services.top:6969/announce
+udp://utracker.pbh-btn.com:6969/announce
 udp://v1046920.hosted-by-vdsina.ru:6969/announce
 udp://v2.iperson.xyz:6969/announce
 udp://v6.vito-tracker.space:6969/announce
